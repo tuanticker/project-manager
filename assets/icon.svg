@@ -1,0 +1,24 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="512" height="512" rx="80" fill="url(#gradient)"/>
+  
+  <!-- Folder icon -->
+  <path d="M128 160C128 142.327 142.327 128 160 128H232L264 160H416C433.673 160 448 174.327 448 192V384C448 401.673 433.673 416 416 416H160C142.327 416 128 401.673 128 384V160Z" fill="white" fill-opacity="0.9"/>
+  
+  <!-- Search magnifier -->
+  <circle cx="340" cy="280" r="50" stroke="#4F46E5" stroke-width="12" fill="none"/>
+  <line x1="378" y1="318" x2="410" y2="350" stroke="#4F46E5" stroke-width="12" stroke-linecap="round"/>
+  
+  <!-- Code brackets inside folder -->
+  <path d="M200 240L180 260L200 280" stroke="#4F46E5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M260 240L280 260L260 280" stroke="#4F46E5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="240" y1="235" x2="220" y2="285" stroke="#4F46E5" stroke-width="8" stroke-linecap="round"/>
+  
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+</svg>
